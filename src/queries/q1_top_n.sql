@@ -1,0 +1,2 @@
+-- Q1: Top-N — top 100 most active repos by event count.
+-- Tests: ORDER BY + LIMIT on a large table.

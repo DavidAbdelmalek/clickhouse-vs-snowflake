@@ -1,0 +1,2 @@
+-- Q3: Time-series rollup — events per hour over a 30-day window.
+-- Tests: time-bucket aggregation + range filter.

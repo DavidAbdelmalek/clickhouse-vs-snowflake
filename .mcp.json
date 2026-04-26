@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "snowflake": {
+      "command": "uvx",
+      "args": [
+        "snowflake-labs-mcp",
+        "--service-config-file",
+        "C:/Users/DavidAbdelmalek/OneDrive - INFORM Datalab/Documents/Personal/Projects/clickhouse-vs-snowflake/.devops-pipelines/snowflake_mcp_config.yaml"
+      ],
+      "env": {
+        "SNOWFLAKE_ACCOUNT": "qf08284.eu-central-1",
+        "SNOWFLAKE_USER": "S_GENAI_DBT_DAVID",
+        "SNOWFLAKE_ROLE": "ACCOUNTADMIN",
+        "SNOWFLAKE_DATABASE": "CLICKHOUSE_DEMO",
+        "SNOWFLAKE_WAREHOUSE": "BENCHMARK_XS",
+        "SNOWFLAKE_PRIVATE_KEY_FILE": "C:/Users/DavidAbdelmalek/.ssh/snowflake-genai/rsa_key.p8"
+      }
+    }
+  }
+}

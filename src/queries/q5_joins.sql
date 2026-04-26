@@ -1,0 +1,2 @@
+-- Q5: Join-heavy — actor × repo × event-type three-way join.
+-- Tests: join planner + shuffle behavior.

@@ -1,0 +1,24 @@
+[project]
+name = "clickhouse-vs-snowflake"
+version = "0.1.0"
+description = "Benchmark ClickHouse Cloud vs Snowflake on GitHub Events"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "David Abdelmalek" }]
+dependencies = [
+    "clickhouse-connect>=0.7",
+    "snowflake-connector-python>=3.7",
+    "python-dotenv>=1.0",
+    "pandas>=2.2",
+    "pyarrow>=15",
+    "matplotlib>=3.8",
+    "jupyter>=1.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

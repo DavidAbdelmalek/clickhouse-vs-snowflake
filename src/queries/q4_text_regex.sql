@@ -1,0 +1,2 @@
+-- Q4: Regex / text — match a pattern on commit messages or repo names.
+-- Tests: string scan / regex performance.

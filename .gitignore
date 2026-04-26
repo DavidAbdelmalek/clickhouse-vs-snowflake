@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+results/
+.ipynb_checkpoints/
+.DS_Store
+
+# Keep .mcp.json (no secrets) but never commit local overrides:
+.claude/settings.local.json

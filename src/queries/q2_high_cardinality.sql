@@ -1,0 +1,2 @@
+-- Q2: High-cardinality group-by — distinct actors, event count per actor.
+-- Tests: GROUP BY on a high-cardinality column.
